@@ -195,4 +195,7 @@ in
   # because Claude Code writes to it.
   home.file.".claude/statusline.sh".source =
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.claude/statusline.sh";
+  # Custom Claude Code terminal themes, picked via /theme.
+  home.file.".claude/themes".source =
+    config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.claude/themes";
 }
